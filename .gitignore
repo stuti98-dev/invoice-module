@@ -1,0 +1,17 @@
+# Composer dependencies (generated using composer install)
+vendor/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary test files
+public/db-test.php
